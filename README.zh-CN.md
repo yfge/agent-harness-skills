@@ -64,6 +64,10 @@ Agent Harness Skills 的目标不是增加仪式感，而是把这些关键约�
 - `templates/`：中立 starter templates，覆盖 entrypoint、validation matrix、delivery record、work-state surface、runtime evidence summary 和 quality report。
 - `Detected Mapping`：每个 skill 输出都应先列出当前仓库已有的等价 artifact，再推荐新增文件。
 
+## 专项核验
+
+三个离线工具随现有技能分发，使用 Python 3.11 或更新版本。[指令评测](skills/repo-harness-assessment/references/skill-evaluation.md)生成三组盲测任务并对独立结果计分。[变更与验收](skills/validation-harness-design/references/impact-and-upkeep.md)追踪下游依赖，检查验收入口和基线漂移。[重复错误](skills/repo-contracts-and-boundaries/references/recurring-errors.md)把稳定的文本违规模式转成可回放的检查。工具不会自行调用模型、启动应用或创建定时任务。
+
 ## 适用场景
 
 当你希望完成这些工作时，可以使用这个仓库：

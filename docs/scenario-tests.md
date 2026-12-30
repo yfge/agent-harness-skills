@@ -2,6 +2,12 @@
 
 Record realistic prompt tests for substantial skill wording changes. Keep entries repo-neutral, concise, and free of private URLs, credentials, secrets, or environment assumptions.
 
+## 2026-12-29 - Downstream impact and verification drift
+
+- Prompt: Only the ordering check changed. Export depends on ordering, and a new file is missing from the map. What needs a rerun, and did verification pass?
+- Observed output: An independent run selected ordering and export, reported the new path as unmapped and exited 1. A full inventory comparison flagged the changed driver and both reruns. No product behavior was verified. A misspelled dependency field initially hid the consumer. The corrected tool rejects that map with exit 2.
+- Recheck: The coverage tests exercise drift, unknown inputs and cycles. The incident tests exercise derivation, false positives and a held-out violation. The instruction evaluation tests use synthetic records only. No measured improvement in model behavior is claimed.
+
 ## 2026-07-15 - Frontier Model Skill Consolidation
 
 - Prompt: "With frontier coding models available, reduce this suite to the skills that still add mechanical or repository-specific value."

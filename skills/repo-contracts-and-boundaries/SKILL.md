@@ -1,6 +1,6 @@
 ---
 name: repo-contracts-and-boundaries
-description: Use when turning architecture, layering, ownership, dependency direction, schemas, structural metrics, quality thresholds, baselines, allowlists, or generated quality snapshots into repository checks.
+description: Use when turning repeated agent errors, architecture, layering, ownership, dependency direction, schemas, structural metrics, quality thresholds, baselines, allowlists, or generated quality snapshots into repository checks.
 license: MIT
 ---
 
@@ -11,6 +11,8 @@ license: MIT
 Convert architectural and structural-quality intent into checks that prevent new drift instead of relying on repeated prose warnings.
 
 This skill owns both repository contracts and quality gardening because both use the same mechanism: collectible rules, diff gates, audit reports, baselines, and gradual debt reduction. For shared harness terms, see `../../references/harness-patterns.md`; when contract files are absent, use `references/build-when-missing.md`; for schema, fixture, and golden-payload contracts, see `references/schema-fixture-contracts.md`; for metrics and generated snapshots, see `references/quality-policy.md`.
+
+For recurring mistakes, use `references/recurring-errors.md`. Group independent incidents by invariant and replay failing and valid examples. For literal rules use `scripts/guard.py`. Preserve existing safeguards until a replacement has demonstrated coverage.
 
 ## When To Use
 

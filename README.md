@@ -64,6 +64,10 @@ Shared methodology support:
 - `templates/`: neutral starter templates for missing roles such as entrypoints, validation matrices, delivery records, work-state surfaces, runtime evidence summaries, and quality reports.
 - `Detected Mapping`: every skill output should name the repository's existing equivalent artifacts before recommending new files.
 
+## Targeted checks
+
+The existing skills include three offline utilities. The [evaluation guide](skills/repo-harness-assessment/references/skill-evaluation.md) prepares blinded prompts and scores three instruction variants. The [coverage guide](skills/validation-harness-design/references/impact-and-upkeep.md) traces downstream dependencies and compares verification inventories. The [incident guide](skills/repo-contracts-and-boundaries/references/recurring-errors.md) turns repeated literal violations into replayable checks. Use Python 3.11 or later. Running these commands does not invoke models or schedule work.
+
 ## When To Use
 
 Use this repository when you want to:

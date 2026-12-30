@@ -1,6 +1,6 @@
 ---
 name: repo-harness-assessment
-description: Use when evaluating repository agent-readiness, mapping harness roles, choosing the next smallest improvement, or designing and reconciling agent entrypoints such as AGENTS.md, CLAUDE.md, GEMINI.md, Cursor rules, or GitHub instructions.
+description: Use when measuring the effect of skills or agent instructions, evaluating repository agent-readiness, mapping harness roles, choosing the next smallest improvement, or designing and reconciling agent entrypoints such as AGENTS.md, CLAUDE.md, GEMINI.md, Cursor rules, or GitHub instructions.
 license: MIT
 ---
 
@@ -11,6 +11,8 @@ license: MIT
 Assess how well a repository lets an agent find its rules, make safe changes, verify them, and produce reviewable evidence.
 
 This is the default router for existing repositories. It also owns agent-entrypoint design because entrypoints are the navigation layer of the assessment, not a separate harness system. For shared vocabulary and neutral artifact names, see `../../references/harness-patterns.md`; when expected harness files are missing, use `references/build-when-missing.md`; for canonical entrypoints, mirrors, and drift prevention, use `references/entrypoint-policy.md`.
+
+For a skill or instruction comparison, use `references/skill-evaluation.md` and `scripts/skill_eval.py`. Freeze the full, domain-only and minimal variants before isolated runs. Report gains, regressions and incomplete evidence separately. Keep operational and permission boundaries fixed.
 
 ## When To Use
 

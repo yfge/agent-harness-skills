@@ -31,6 +31,14 @@ Do not load all skills by default. Repository profiles in `references/harness-pr
 - Use `work-state-and-delivery` when the user asks where requirements or tasks belong, or wants to design task, ledger, review, handoff, acceptance, delivery-artifact, or commit-coupling policy.
 - For ordinary commits, follow the target repository's `AGENTS.md` or contributor rules directly; use `work-state-and-delivery` only when the policy itself is missing, conflicting, or being redesigned.
 
+## Focused checks
+
+| Request | Skill and reference | Output |
+| --- | --- | --- |
+| Measure the benefit of guidance | [Instruction evaluation](skills/repo-harness-assessment/references/skill-evaluation.md) | Blinded assignments and probe results |
+| Trace change impact or refresh verification | [Coverage](skills/validation-harness-design/references/impact-and-upkeep.md) | Downstream claims, drift and rechecks |
+| Stop a recurring error | [Incident replay](skills/repo-contracts-and-boundaries/references/recurring-errors.md) | A replayed check and counterexamples |
+
 ## Skill Value Rule
 
 Keep a capability as a standalone skill only when it contributes at least one of these:
