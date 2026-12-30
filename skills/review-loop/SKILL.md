@@ -1,6 +1,6 @@
 ---
 name: review-loop
-description: Use when a complex change needs independent acceptance, a bounded review and repair cycle, or repeated reviews keep surfacing regressions without converging.
+description: Use when comparing competing implementations in a blind review, challenging a design or change with adversarial reviewers, or when a complex change needs independent acceptance, a bounded review and repair cycle, or repeated reviews keep surfacing regressions without converging.
 license: MIT
 ---
 
@@ -9,6 +9,8 @@ license: MIT
 ## Overview
 
 Resolve demonstrated defects against fixed acceptance criteria. Stop when the evidence supports delivery or further work needs a different decision.
+
+For competing solutions or an adversarial review, use `references/panel.md` and `scripts/panel.py`. Isolate candidates, keep judges independent and require a reproducible counterexample for each confirmed defect. Run the bounded acceptance loop on the final snapshot even after a clear selection.
 
 ## When To Use
 
@@ -23,7 +25,7 @@ Resolve demonstrated defects against fixed acceptance criteria. Stop when the ev
 ## Execution Order
 
 - First: Record the baseline and freeze the plan outside the implementer's edit scope. Use the existing task record or see `references/build-when-missing.md`.
-- Then: Review one candidate at a time. Reproduce each blocker, make only authorized fixes and recheck the resulting snapshot.
+- Then: For final acceptance, review one candidate at a time. Reproduce each blocker, make only authorized fixes and recheck the resulting snapshot.
 - Finally: Verify evidence against the final candidate, then report the stop reason and unresolved work.
 
 ## Step-by-Step Process

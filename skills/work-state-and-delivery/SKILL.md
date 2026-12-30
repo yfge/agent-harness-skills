@@ -1,6 +1,6 @@
 ---
 name: work-state-and-delivery
-description: Use when designing or reconciling design docs, task boards, external trackers, execution plans, delivery records, handoffs, review evidence, task-to-change traceability, or repository commit-coupling policy.
+description: Use when coordinating parallel tasks, overnight work, decision logs or resumable handoffs, or designing or reconciling design docs, task boards, external trackers, execution plans, delivery records, handoffs, review evidence, task-to-change traceability, or repository commit-coupling policy.
 license: MIT
 ---
 
@@ -12,7 +12,11 @@ Keep intent, current work state, acceptance criteria, and delivery evidence conn
 
 This optional governance skill combines planning surfaces and delivery ledgers because they meet at task-to-change traceability. It also owns repository commit-coupling policy, but it should not load for an ordinary commit that already follows clear repository rules. For shared harness terms, see `../../references/harness-patterns.md`; when governance surfaces are missing, use `references/build-when-missing.md`; for delivery, skip, artifact, and commit rules, use `references/delivery-and-commit-policy.md`.
 
+For batch work, go directly to `references/batch.md` and `scripts/batch.py`. Freeze dependencies, owners, exclusive write paths, checks, deadline and attempt budget. Record decisions as work proceeds. Before dispatch or handoff, check current revisions, independent evidence and restoration of shared resources. Stop at human handoff.
+
 ## When To Use
+
+- Several workers need safe assignments, a decision history or a recoverable overnight queue.
 
 - The user asks where requirements, design decisions, tasks, acceptance criteria, or execution plans should live.
 - A repository needs a task board, external-tracker mapping, delivery record, handoff note, or review evidence policy.
@@ -55,6 +59,8 @@ Do not use this skill solely for `git status`, a read-only diff, or a normal com
 
 ## Output Format
 
+For batch work, return the next eligible tasks or stop reason, current owners, verified revisions, blocked work, remaining budget and decision evidence from the handoff report. Use the following template for governance changes.
+
 ```markdown
 # Work State And Delivery
 
@@ -95,3 +101,4 @@ Do not use this skill solely for `git status`, a read-only diff, or a normal com
 - "Should this requirement live in a design doc, issue tracker, or execution plan?"
 - "Unify our task state, review evidence, and handoff policy."
 - "Define how tracked task updates and delivery artifacts should couple to commits."
+- "Split these tasks across workers, serialize shared writes and leave a reviewable handoff by morning."

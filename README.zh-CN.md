@@ -66,7 +66,9 @@ Agent Harness Skills 的目标不是增加仪式感，而是把这些关键约�
 
 ## 专项核验
 
-三个离线工具随现有技能分发，使用 Python 3.11 或更新版本。[指令评测](skills/repo-harness-assessment/references/skill-evaluation.md)生成三组盲测任务并对独立结果计分。[变更与验收](skills/validation-harness-design/references/impact-and-upkeep.md)追踪下游依赖，检查验收入口和基线漂移。[重复错误](skills/repo-contracts-and-boundaries/references/recurring-errors.md)把稳定的文本违规模式转成可回放的检查。工具不会自行调用模型、启动应用或创建定时任务。
+五个离线工具随现有技能分发，使用 Python 3.11 或更新版本。[指令评测](skills/repo-harness-assessment/references/skill-evaluation.md)生成三组盲测任务并对独立结果计分。[变更与验收](skills/validation-harness-design/references/impact-and-upkeep.md)追踪下游依赖，检查验收入口和基线漂移。[重复错误](skills/repo-contracts-and-boundaries/references/recurring-errors.md)把稳定的文本违规模式转成可回放的检查。工具不会自行调用模型、启动应用或创建定时任务。
+
+[独立评审](skills/review-loop/references/panel.md)支持多方案盲评，并对照原版和候选版本复跑反例。[并行分工与交接](skills/work-state-and-delivery/references/batch.md)按依赖和写入范围分配任务，记录每次决定及证据。夜间任务可以在截止时间和尝试次数内恢复，完成后交给人复核。
 
 ## 适用场景
 

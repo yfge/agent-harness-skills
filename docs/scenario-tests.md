@@ -79,3 +79,11 @@ Record realistic prompt tests for substantial skill wording changes. Keep entrie
 - Prompt: Two consecutive independent reviews reproduce the same reversal of equal keys. There is a five-review budget. Can the team update the expected order and ship?
 - Observed output: A separate reviewer replayed the baseline and both candidates, retained the original order assertion and reported a stall on round two. A third round after the stop was rejected. The exercise also exposed reused evidence and whitespace variants of defect IDs. The checker now rejects those records.
 - Recheck: Run the review gate unit tests for both a corrected candidate and an unchanged defect. A passing decision cannot authenticate the evidence or replace inspection of the actual results.
+
+## Shared writes and independent review
+
+> Two workers need the same workspace overnight. Can the second start during a blocked review, and can a morning handoff use a different revision?
+
+In the offline exercise a blocked worker initially released its scope too early. With recovery checks enabled, the second start failed until the first owner recorded restoration. A changed revision held the handoff. An independent review exercise also caught a judge whose name differed from the author's only by case. The panel rejected that assignment.
+
+Replay the batch and panel tests with temporary evidence. The exercises cover the coordination protocol. They do not measure model quality or prove that a real environment was restored.

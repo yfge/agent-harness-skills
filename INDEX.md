@@ -38,6 +38,8 @@ Do not load all skills by default. Repository profiles in `references/harness-pr
 | Measure the benefit of guidance | [Instruction evaluation](skills/repo-harness-assessment/references/skill-evaluation.md) | Blinded assignments and probe results |
 | Trace change impact or refresh verification | [Coverage](skills/validation-harness-design/references/impact-and-upkeep.md) | Downstream claims, drift and rechecks |
 | Stop a recurring error | [Incident replay](skills/repo-contracts-and-boundaries/references/recurring-errors.md) | A replayed check and counterexamples |
+| Compare candidates or reproduce counterexamples | [Independent review](skills/review-loop/references/panel.md) | A recommendation or unresolved evidence |
+| Split work, coordinate an overnight queue or review decisions | [Batch and handoff](skills/work-state-and-delivery/references/batch.md) | Eligible tasks, decision trail and handoff |
 
 ## Skill Value Rule
 
