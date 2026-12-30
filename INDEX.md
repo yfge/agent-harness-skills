@@ -40,6 +40,10 @@ Do not load all skills by default. Repository profiles in `references/harness-pr
 | Stop a recurring error | [Incident replay](skills/repo-contracts-and-boundaries/references/recurring-errors.md) | A replayed check and counterexamples |
 | Compare candidates or reproduce counterexamples | [Independent review](skills/review-loop/references/panel.md) | A recommendation or unresolved evidence |
 | Split work, coordinate an overnight queue or review decisions | [Batch and handoff](skills/work-state-and-delivery/references/batch.md) | Eligible tasks, decision trail and handoff |
+| Model retry behavior or prove an invariant | [Formal checks](skills/repo-contracts-and-boundaries/references/formal.md) | Counterexample, bounded search and induction |
+| Distill past engineering decisions | [Scoped lessons](skills/repo-harness-assessment/references/lessons.md) | Repeated observations, contrary evidence and review status |
+| Allocate work across models | [Routing](skills/work-state-and-delivery/references/dispatch.md) | Assignments within capacity and spend limits |
+| Automate an authorized local merge | [Local integration](skills/work-state-and-delivery/references/merge.md) | Preview or conditional fast-forward |
 
 ## Skill Value Rule
 

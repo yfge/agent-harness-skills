@@ -87,3 +87,17 @@ Record realistic prompt tests for substantial skill wording changes. Keep entrie
 In the offline exercise a blocked worker initially released its scope too early. With recovery checks enabled, the second start failed until the first owner recorded restoration. A changed revision held the handoff. An independent review exercise also caught a judge whose name differed from the author's only by case. The panel rejected that assignment.
 
 Replay the batch and panel tests with temporary evidence. The exercises cover the coordination protocol. They do not measure model quality or prove that a real environment was restored.
+
+## Bounded automation with fresh evidence
+
+> Two workers retry the same operation. Can the same effect be recorded twice?
+
+TLC 2.19 found both reads before either commit in the failing model. The atomic version visited nine distinct states and left none on the queue. Lean 4.14 checked the projected retry theorem without axioms. The exercise did not examine a running implementation.
+
+> Which lessons from two selected sessions still hold after a contradictory observation?
+
+Two separate synthetic observations produced a candidate for review. An independently pinned fixture register made the guidance available. Adding a counterexample suspended it. A decision journal requires both its initial plan digest and its final checkpoint.
+
+> Reassign work when a model is busy. Can an earlier approval be used again after an operator reverses a merge?
+
+The routing exercise initially charged a previous settled attempt at its full cap. The corrected run reserved only the current attempt and spent five of nine units before assigning the remaining four. A disposable bare repository accepted the authorized fast-forward once. The reversal test refused another application of the same approval. Additional tests cover changed source and target branches, submodule pointers and paths reverted inside the incoming history.

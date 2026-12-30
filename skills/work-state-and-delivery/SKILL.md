@@ -1,6 +1,6 @@
 ---
 name: work-state-and-delivery
-description: Use when coordinating parallel tasks, overnight work, decision logs or resumable handoffs, or designing or reconciling design docs, task boards, external trackers, execution plans, delivery records, handoffs, review evidence, task-to-change traceability, or repository commit-coupling policy.
+description: Use when routing tasks across models, planning a budgeted merge, coordinating parallel or overnight work, reviewing decisions or resuming a handoff, or designing or reconciling design docs, task boards, external trackers, execution plans, delivery records, handoffs, review evidence, task-to-change traceability, or repository commit-coupling policy.
 license: MIT
 ---
 
@@ -12,12 +12,13 @@ Keep intent, current work state, acceptance criteria, and delivery evidence conn
 
 This optional governance skill combines planning surfaces and delivery ledgers because they meet at task-to-change traceability. It also owns repository commit-coupling policy, but it should not load for an ordinary commit that already follows clear repository rules. For shared harness terms, see `../../references/harness-patterns.md`; when governance surfaces are missing, use `references/build-when-missing.md`; for delivery, skip, artifact, and commit rules, use `references/delivery-and-commit-policy.md`.
 
-For batch work, go directly to `references/batch.md` and `scripts/batch.py`. Freeze dependencies, owners, exclusive write paths, checks, deadline and attempt budget. Record decisions as work proceeds. Before dispatch or handoff, check current revisions, independent evidence and restoration of shared resources. Stop at human handoff.
+For batch work, go directly to `references/batch.md` and `scripts/batch.py`. Freeze dependencies, owners, exclusive write paths, checks, deadline and attempt budget. Record decisions as work proceeds. Before dispatch or handoff, check current revisions, independent evidence and restoration of shared resources. Default to human handoff.
+
+For cross-model assignments, use `references/dispatch.md` and `scripts/dispatch.py`. Respect the user-approved pool, data boundaries, capacity and total spend. Only an explicit grant for a local fast-forward activates `references/merge.md` and `scripts/merge.py`. Preview first. Never infer merge authority from a successful batch.
 
 ## When To Use
 
 - Several workers need safe assignments, a decision history or a recoverable overnight queue.
-
 - The user asks where requirements, design decisions, tasks, acceptance criteria, or execution plans should live.
 - A repository needs a task board, external-tracker mapping, delivery record, handoff note, or review evidence policy.
 - Design docs, task state, ledgers, reviews, and commits duplicate or contradict each other.

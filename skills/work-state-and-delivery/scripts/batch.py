@@ -254,18 +254,10 @@ class Batch:
         return '\n'.join(lines)
 
 
-def execute(args):
+def replay(args):
     run = args.run
     path = run/'plan.json'
     log = run/'decisions.jsonl'
-    if args.command == 'init':
-        raw = args.source.read_bytes()
-        validate(json.loads(raw, object_pairs_hook=unique))
-        run.mkdir(mode=0o700)
-        path.write_bytes(raw)
-        log.touch()
-        (run/'proofs').mkdir()
-        return sha(raw)
     require(not log.is_symlink() and not path.is_symlink() and log.stat().st_nlink == 1,
             'unexpected run file link')
     raw = path.read_bytes()
@@ -289,6 +281,22 @@ def execute(args):
         batch.apply(item, at, replay=True)
         prior = at
     require(args.tip is None or args.tip == tip, 'journal checkpoint mismatch')
+    return batch, heads, now, tip
+
+
+def execute(args):
+    run = args.run
+    path = run/'plan.json'
+    log = run/'decisions.jsonl'
+    if args.command == 'init':
+        raw = args.source.read_bytes()
+        validate(json.loads(raw, object_pairs_hook=unique))
+        run.mkdir(mode=0o700)
+        path.write_bytes(raw)
+        log.touch()
+        (run/'proofs').mkdir()
+        return sha(raw)
+    batch, heads, now, tip = replay(args)
     if args.command == 'record':
         for source in (args.event, args.heads):
             if source:

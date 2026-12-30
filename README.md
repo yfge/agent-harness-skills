@@ -66,9 +66,11 @@ Shared methodology support:
 
 ## Targeted checks
 
-The existing skills include five offline utilities. The [evaluation guide](skills/repo-harness-assessment/references/skill-evaluation.md) prepares blinded prompts and scores three instruction variants. The [coverage guide](skills/validation-harness-design/references/impact-and-upkeep.md) traces downstream dependencies and compares verification inventories. The [incident guide](skills/repo-contracts-and-boundaries/references/recurring-errors.md) turns repeated literal violations into replayable checks. Use Python 3.11 or later. Running these commands does not invoke models or schedule work.
+The existing skills include focused utilities. The [evaluation guide](skills/repo-harness-assessment/references/skill-evaluation.md) prepares blinded prompts and scores three instruction variants. The [coverage guide](skills/validation-harness-design/references/impact-and-upkeep.md) traces downstream dependencies and compares verification inventories. The [incident guide](skills/repo-contracts-and-boundaries/references/recurring-errors.md) turns repeated literal violations into replayable checks. Use Python 3.11 or later. Running these commands does not invoke models or schedule work.
 
 [Independent review](skills/review-loop/references/panel.md) compares blinded submissions and checks counterexamples against the original and proposed versions. [Parallel work and handoff](skills/work-state-and-delivery/references/batch.md) tracks task dependencies, exclusive writes, attempts and evidence. A coordinator can resume a bounded overnight queue and review the decision history before human handoff.
+
+[Formal checks](skills/repo-contracts-and-boundaries/references/formal.md) test a retry model with TLC and Lean 4. [Scoped lessons](skills/repo-harness-assessment/references/lessons.md) collect reviewed patterns from selected records. [Routing](skills/work-state-and-delivery/references/dispatch.md) assigns work within data, capacity and cost limits. [Local integration](skills/work-state-and-delivery/references/merge.md) previews an approved fast-forward in a dedicated bare repository. Only the explicit apply mode can move a branch.
 
 ## When To Use
 

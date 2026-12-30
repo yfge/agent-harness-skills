@@ -1,6 +1,6 @@
 ---
 name: repo-harness-assessment
-description: Use when measuring the effect of skills or agent instructions, evaluating repository agent-readiness, mapping harness roles, choosing the next smallest improvement, or designing and reconciling agent entrypoints such as AGENTS.md, CLAUDE.md, GEMINI.md, Cursor rules, or GitHub instructions.
+description: Use when deriving reusable engineering lessons from selected sessions, measuring the effect of skills or agent instructions, evaluating repository agent-readiness, mapping harness roles, choosing the next smallest improvement, or designing and reconciling agent entrypoints such as AGENTS.md, CLAUDE.md, GEMINI.md, Cursor rules, or GitHub instructions.
 license: MIT
 ---
 
@@ -14,8 +14,11 @@ This is the default router for existing repositories. It also owns agent-entrypo
 
 For a skill or instruction comparison, use `references/skill-evaluation.md` and `scripts/skill_eval.py`. Freeze the full, domain-only and minimal variants before isolated runs. Report gains, regressions and incomplete evidence separately. Keep operational and permission boundaries fixed.
 
+For lessons from historical sessions, start with `references/lessons.md` and `scripts/lessons.py`. Limit collection to the selected exports. Separate recurring observations from human-approved guidance and recheck the scope, counterexamples, expiration and revocation before reuse.
+
 ## When To Use
 
+- The user wants to identify recurring engineering decisions or check whether earlier advice still applies.
 - The user asks what harness pieces a repository is missing.
 - The user wants to create, shrink, reconcile, or diagnose `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, Cursor rules, or GitHub instructions.
 - You need to compare entrypoints, validation commands, runtime evidence, delivery records, or quality gates across repositories.
@@ -55,6 +58,8 @@ For a skill or instruction comparison, use `references/skill-evaluation.md` and 
 - Overbuild: do not recommend a full platform, broad scaffold, or cross-environment deployment system before the minimum slice is justified.
 
 ## Output Format
+
+For lessons, report the scope, candidate IDs, observation references, review state and proposed verification. Use the following template for a repository assessment.
 
 ```markdown
 # Repo Harness Assessment
@@ -113,3 +118,4 @@ For a skill or instruction comparison, use `references/skill-evaluation.md` and 
 - "Reconcile AGENTS.md, CLAUDE.md, and GEMINI.md without duplicating rules."
 - "Compare this repository against a mature run-artifact pattern."
 - "Can an agent safely take over this project as it stands?"
+- "Which lessons from these two engineering sessions hold up against later evidence?"

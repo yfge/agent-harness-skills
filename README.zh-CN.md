@@ -66,9 +66,11 @@ Agent Harness Skills 的目标不是增加仪式感，而是把这些关键约�
 
 ## 专项核验
 
-五个离线工具随现有技能分发，使用 Python 3.11 或更新版本。[指令评测](skills/repo-harness-assessment/references/skill-evaluation.md)生成三组盲测任务并对独立结果计分。[变更与验收](skills/validation-harness-design/references/impact-and-upkeep.md)追踪下游依赖，检查验收入口和基线漂移。[重复错误](skills/repo-contracts-and-boundaries/references/recurring-errors.md)把稳定的文本违规模式转成可回放的检查。工具不会自行调用模型、启动应用或创建定时任务。
+专项工具随现有技能分发，使用 Python 3.11 或更新版本。[指令评测](skills/repo-harness-assessment/references/skill-evaluation.md)生成三组盲测任务并对独立结果计分。[变更与验收](skills/validation-harness-design/references/impact-and-upkeep.md)追踪下游依赖，检查验收入口和基线漂移。[重复错误](skills/repo-contracts-and-boundaries/references/recurring-errors.md)把稳定的文本违规模式转成可回放的检查。工具不会自行调用模型、启动应用或创建定时任务。
 
 [独立评审](skills/review-loop/references/panel.md)支持多方案盲评，并对照原版和候选版本复跑反例。[并行分工与交接](skills/work-state-and-delivery/references/batch.md)按依赖和写入范围分配任务，记录每次决定及证据。夜间任务可以在截止时间和尝试次数内恢复，完成后交给人复核。
+
+[形式化验证](skills/repo-contracts-and-boundaries/references/formal.md)用 TLC 和 Lean 4 核对并发重试模型。[历史经验](skills/repo-harness-assessment/references/lessons.md)从选定记录提炼可复核的经验。[跨模型分工](skills/work-state-and-delivery/references/dispatch.md)按数据权限、可用容量和预算分配任务。[本地合并](skills/work-state-and-delivery/references/merge.md)限于经明确授权的专用裸仓库，默认预演，只有显式执行才会快进目标分支。
 
 ## 适用场景
 
