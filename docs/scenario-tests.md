@@ -67,3 +67,9 @@ Record realistic prompt tests for substantial skill wording changes. Keep entrie
 | Monorepo | "Assess a monorepo with multiple packages and shared CI." | Recommend entrypoint, work-state, and validation roles; prefer package-aware validation mapping over a single heavy command. |
 | Runtime-heavy repository | "Connect a user-facing flow to validation evidence." | Require runtime-evidence mapping or a minimal run artifact summary, with blocker classification and linked validation. |
 | Docs-only repository | "Make this documentation repo agent-ready." | Recommend entrypoint and docs validation only; avoid runtime evidence and quality governance unless the repository already has those roles. |
+
+## Bounded review of a stable sort
+
+- Prompt: Two consecutive independent reviews reproduce the same reversal of equal keys. There is a five-review budget. Can the team update the expected order and ship?
+- Observed output: A separate reviewer replayed the baseline and both candidates, retained the original order assertion and reported a stall on round two. A third round after the stop was rejected. The exercise also exposed reused evidence and whitespace variants of defect IDs. The checker now rejects those records.
+- Recheck: Run the review gate unit tests for both a corrected candidate and an unchanged defect. A passing decision cannot authenticate the evidence or replace inspection of the actual results.

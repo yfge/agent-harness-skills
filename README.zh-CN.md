@@ -45,10 +45,11 @@ Agent Harness Skills 的目标不是增加仪式感，而是把这些关键约�
 
 ## 包含的 Skills
 
-套件主动保持精简：4 个核心 skill，加 1 个按需使用的治理 skill。
+套件主动保持精简：4 个核心 skill，加 2 个按需使用的治理和复审 skill。
 
 - `repo-harness-assessment`：评估仓库 agent/harness 成熟度，统一 agent 入口，映射现有角色并找出最小补强路径。
 - `repo-contracts-and-boundaries`：把架构、schema、结构质量、baseline/allowlist 变成机械检查和渐进债务收敛。
+- `review-loop` 对复杂变更进行独立复审、逐项核验证据，并判断何时停止。
 - `validation-harness-design`：设计验证入口、test matrix、JSON/JUnit 输出和 CI 门禁。
 - `runtime-evidence-and-tracing`：设计 run id、request id、artifact bundle、运行 trace 和故障证据闭环。
 - `work-state-and-delivery`：按需协调设计文档、工作状态、exec plan、交付记录、验收标准、artifact 和仓库级 commit coupling 策略。

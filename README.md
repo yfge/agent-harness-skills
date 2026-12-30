@@ -45,10 +45,11 @@ Agent Harness Skills turns those expectations into reusable repository practices
 
 ## Included Skills
 
-The suite deliberately stays small: four core skills plus one optional governance skill.
+The suite deliberately stays small: four core skills plus two optional skills for governance and review.
 
 - `repo-harness-assessment`: assess harness maturity, reconcile agent entrypoints, map existing roles, and identify the smallest useful next slice.
 - `repo-contracts-and-boundaries`: turn architecture, schemas, structural quality, baselines, and allowlists into mechanical checks and gradual debt reduction.
+- `review-loop` controls independent reviews, evidence and stopping decisions for complex changes.
 - `validation-harness-design`: design repo validation entrypoints, test matrix, JSON/JUnit outputs, and CI gates.
 - `runtime-evidence-and-tracing`: design run IDs, request IDs, artifact bundles, runtime traces, and failure evidence.
 - `work-state-and-delivery`: optionally coordinate design docs, tracked work, execution plans, delivery records, acceptance criteria, artifacts, and repository commit-coupling policy.

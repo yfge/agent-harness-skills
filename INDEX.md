@@ -2,15 +2,16 @@
 
 ## Recommended Composition
 
-The suite has four core skills and one optional governance skill:
+The suite has four core skills and two optional skills for governance and review:
 
 1. `repo-harness-assessment` - start here for an existing repo; map roles, reconcile agent entrypoints, and choose the smallest useful next slice.
 2. `repo-contracts-and-boundaries` - encode architecture boundaries, structural quality, baselines, and drift prevention.
 3. `validation-harness-design` - define command surfaces, report formats, and CI gates.
 4. `runtime-evidence-and-tracing` - connect runtime behavior and failures to evidence artifacts.
 5. `work-state-and-delivery` - optionally govern design intent, tracked work, delivery evidence, and commit coupling when the repository needs those roles.
+6. `review-loop` - coordinate bounded independent review and repairs on an approved change.
 
-Do not load all five by default. Repository profiles in `references/harness-profiles.json` define the minimum roles for each archetype and map those roles to skill owners.
+Do not load all skills by default. Repository profiles in `references/harness-profiles.json` define the minimum roles for each archetype and map those roles to skill owners.
 
 ## Trigger Strength
 
